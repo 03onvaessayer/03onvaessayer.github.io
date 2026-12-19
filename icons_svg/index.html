@@ -17,7 +17,12 @@
         const ul = document.getElementById("liste");
         for (const f of files) {
           const li = document.createElement("li");
-          li.textContent = f;
+          const a = document.createElement("a");
+          a.href = f;
+          a.textContent = f;
+          a.target = "_blank";
+          a.rel = "noopener";
+          li.appendChild(a);
           ul.appendChild(li);
         }
       })
