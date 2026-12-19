@@ -3,6 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <title>Liste</title>
+  <style>
+    li { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.25rem; }
+    img { width: 24px; height: 24px; object-fit: contain; }
+  </style>
 </head>
 <body>
   <ul id="liste"></ul>
@@ -17,12 +21,18 @@
         const ul = document.getElementById("liste");
         for (const f of files) {
           const li = document.createElement("li");
+
+          const img = document.createElement("img");
+          img.src = f;
+          img.alt = "";
+
           const a = document.createElement("a");
           a.href = f;
           a.textContent = f;
           a.target = "_blank";
           a.rel = "noopener";
-          li.appendChild(a);
+
+          li.append(img, a);
           ul.appendChild(li);
         }
       })
