@@ -1,0 +1,1265 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4264432,
+          47.263133
+        ]
+      },
+      "properties": {
+        "title": "Électhor",
+        "description": "Électrik / Vol | 3527 PC | 178 PV | Tonnerre",
+        "image": "Electric.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#fff500",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4281633,
+          47.2805917
+        ]
+      },
+      "properties": {
+        "title": "Évoli",
+        "description": "Normal | 1071 PC | 95 PV | Météores",
+        "image": "Normal.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#0027ff",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4300236,
+          47.2770249
+        ]
+      },
+      "properties": {
+        "title": "Alakazam",
+        "description": "Psy | 3057 PC | 130 PV | Psyko",
+        "image": "Psychic.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#F95587",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4245622,
+          47.2750514
+        ]
+      },
+      "properties": {
+        "title": "Amphinobi",
+        "description": "Eau / Ténèbres | 2654 PC | 152 PV | Hydrocanon",
+        "image": "Water.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#00baff",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4205912,
+          47.2591614
+        ]
+      },
+      "properties": {
+        "title": "Aquali",
+        "description": "Eau | 3114 PC | 215 PV | Hydrocanon",
+        "image": "Water.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#00baff",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.43,
+          47.2766898
+        ]
+      },
+      "properties": {
+        "title": "Arcanin",
+        "description": "Feu | 3029 PC | 175 PV | Lance-Flammes",
+        "image": "Fire.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#ffce00",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4238048,
+          47.286614
+        ]
+      },
+      "properties": {
+        "title": "Arceus",
+        "description": "Normal | 3989 PC | 205 PV | Jugement",
+        "image": "Normal.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#0027ff",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4265021,
+          47.2772268
+        ]
+      },
+      "properties": {
+        "title": "Arcko",
+        "description": "Plante | 1053 PC | 85 PV | Éco-Sphère",
+        "image": "Grass.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#00FF00",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4250396,
+          47.2597623
+        ]
+      },
+      "properties": {
+        "title": "Artikodin",
+        "description": "Glace / Vol | 3051 PC | 178 PV | Laser Glace",
+        "image": "Ice.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#96D9D6",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4309742,
+          47.2760632
+        ]
+      },
+      "properties": {
+        "title": "Braségali",
+        "description": "Feu / Combat | 2848 PC | 162 PV | Pied Brûleur",
+        "image": "Fire.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#ffce00",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 11,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4334006,
+          47.2744649
+        ]
+      },
+      "properties": {
+        "title": "Bulbizarre",
+        "description": "Plante / Poison | 1115 PC | 90 PV | Fouet Lianes",
+        "image": "Grass.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#00FF00",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 12,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4303995,
+          47.2704992
+        ]
+      },
+      "properties": {
+        "title": "Carapuce",
+        "description": "Eau | 946 PC | 88 PV | Pistolet à O",
+        "image": "Water.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#00baff",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 13,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4222108,
+          47.2590881
+        ]
+      },
+      "properties": {
+        "title": "Carchacrok",
+        "description": "Dragon / Sol | 3962 PC | 198 PV | Draco-Griffe",
+        "image": "Dragon.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#6F35FC",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.427375,
+          47.2871688
+        ]
+      },
+      "properties": {
+        "title": "Cizayox",
+        "description": "Insecte / Acier | 3001 PC | 148 PV | Plaie-Croix",
+        "image": "Bug.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#d7a7ff",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 15,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4354715,
+          47.2601851
+        ]
+      },
+      "properties": {
+        "title": "Darkrai",
+        "description": "Ténèbres | 3739 PC | 148 PV | Vibrobscur",
+        "image": "Dark.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#705746",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 16,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4245915,
+          47.273595
+        ]
+      },
+      "properties": {
+        "title": "Dialga",
+        "description": "Acier / Dragon | 4038 PC | 185 PV | Hurle-Temps",
+        "image": "Steel.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#B7B7CE",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4232454,
+          47.2733203
+        ]
+      },
+      "properties": {
+        "title": "Dracaufeu",
+        "description": "Feu / Vol | 2889 PC | 158 PV | Lance-Flammes",
+        "image": "Fire.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#ffce00",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 18,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4365296,
+          47.2607127
+        ]
+      },
+      "properties": {
+        "title": "Dracolosse",
+        "description": "Dragon / Vol | 3792 PC | 177 PV | Draco-Griffe",
+        "image": "Dragon.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#6F35FC",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 19,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4342545,
+          47.2617159
+        ]
+      },
+      "properties": {
+        "title": "Ectoplasma",
+        "description": "Spectre / Poison | 2878 PC | 135 PV | Ball'Ombre",
+        "image": "Ghost.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#735797",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 20,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4327866,
+          47.2721834
+        ]
+      },
+      "properties": {
+        "title": "Florizarre",
+        "description": "Plante / Poison | 2720 PC | 162 PV | Végé-Attaque",
+        "image": "Grass.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#00FF00",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 21,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.434327,
+          47.2597601
+        ]
+      },
+      "properties": {
+        "title": "Gardevoir",
+        "description": "Psy / Fée | 3093 PC | 144 PV | Pouvoir Lunaire",
+        "image": "Psychic.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#F95587",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 22,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4249136,
+          47.2834321
+        ]
+      },
+      "properties": {
+        "title": "Germignon",
+        "description": "Plante | 935 PC | 90 PV | Tranch'Herbe",
+        "image": "Grass.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#00FF00",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 23,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4254455,
+          47.2750206
+        ]
+      },
+      "properties": {
+        "title": "Gobou",
+        "description": "Eau | 1128 PC | 95 PV | Pistolet à O",
+        "image": "Water.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#00baff",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 24,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4287537,
+          47.2779548
+        ]
+      },
+      "properties": {
+        "title": "Goupix",
+        "description": "Feu | 883 PC | 82 PV | Flammèche",
+        "image": "Fire.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#ffce00",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 25,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4242977,
+          47.2700418
+        ]
+      },
+      "properties": {
+        "title": "Groudon",
+        "description": "Sol | 4115 PC | 185 PV | Lame Pangéenne",
+        "image": "Ground.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#9e2727",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 26,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4206053,
+          47.2858648
+        ]
+      },
+      "properties": {
+        "title": "Héricendre",
+        "description": "Feu | 980 PC | 84 PV | Flammèche",
+        "image": "Fire.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#ffce00",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 27,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4201161,
+          47.2599675
+        ]
+      },
+      "properties": {
+        "title": "Ho-Oh",
+        "description": "Feu / Vol | 3863 PC | 193 PV | Feu Sacré",
+        "image": "Fire.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#ffce00",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 28,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4192964,
+          47.284716
+        ]
+      },
+      "properties": {
+        "title": "Jungko",
+        "description": "Plante | 2757 PC | 148 PV | Lame-Feuille",
+        "image": "Grass.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#00FF00",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 29,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4276397,
+          47.2751198
+        ]
+      },
+      "properties": {
+        "title": "Kaiminus",
+        "description": "Eau | 1131 PC | 95 PV | Pistolet à O",
+        "image": "Water.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#00baff",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 30,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4397862,
+          47.2639795
+        ]
+      },
+      "properties": {
+        "title": "Kyogre",
+        "description": "Eau | 4115 PC | 185 PV | Onde Originelle",
+        "image": "Water.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#00baff",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 31,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4353506,
+          47.2633939
+        ]
+      },
+      "properties": {
+        "title": "Léviator",
+        "description": "Eau / Vol | 3391 PC | 182 PV | Hydrocanon",
+        "image": "Water.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#00baff",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 32,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4275916,
+          47.2736512
+        ]
+      },
+      "properties": {
+        "title": "Lokhlass",
+        "description": "Eau / Glace | 2641 PC | 215 PV | Laser Glace",
+        "image": "Water.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#00baff",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 33,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.431528,
+          47.279542
+        ]
+      },
+      "properties": {
+        "title": "Lucario",
+        "description": "Combat / Acier | 2703 PC | 148 PV | Aurasphère",
+        "image": "Fighting.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#C22E28",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 34,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4272107,
+          47.2782299
+        ]
+      },
+      "properties": {
+        "title": "Lugia",
+        "description": "Psy / Vol | 3703 PC | 193 PV | Aérobast",
+        "image": "Psychic.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#F95587",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 35,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4329799,
+          47.2784436
+        ]
+      },
+      "properties": {
+        "title": "Métalosse",
+        "description": "Acier / Psy | 3791 PC | 162 PV | Poing Météor",
+        "image": "Steel.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#B7B7CE",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 36,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4280711,
+          47.2781607
+        ]
+      },
+      "properties": {
+        "title": "Métamorph",
+        "description": "Normal | 832 PC | 92 PV | Morphing",
+        "image": "Normal.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#0027ff",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 37,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4270839,
+          47.2813882
+        ]
+      },
+      "properties": {
+        "title": "Magicarpe",
+        "description": "Eau | 274 PC | 50 PV | Trempette",
+        "image": "Water.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#00baff",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 38,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4295926,
+          47.2766022
+        ]
+      },
+      "properties": {
+        "title": "Mentali",
+        "description": "Psy | 3170 PC | 142 PV | Psyko",
+        "image": "Psychic.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#F95587",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 39,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4302311,
+          47.2780683
+        ]
+      },
+      "properties": {
+        "title": "Mew",
+        "description": "Psy | 3265 PC | 185 PV | Psyko",
+        "image": "Psychic.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#F95587",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 40,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4291288,
+          47.2767888
+        ]
+      },
+      "properties": {
+        "title": "Mewtwo",
+        "description": "Psy | 4178 PC | 193 PV | Frappe Psy",
+        "image": "Psychic.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#F95587",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 41,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4265985,
+          47.2757656
+        ]
+      },
+      "properties": {
+        "title": "Miaouss",
+        "description": "Normal | 748 PC | 85 PV | Jackpot",
+        "image": "Normal.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#0027ff",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 42,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4296458,
+          47.2762461
+        ]
+      },
+      "properties": {
+        "title": "Mimiqui",
+        "description": "Spectre / Fée | 2450 PC | 125 PV | Câlinerie",
+        "image": "Ghost.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#735797",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 43,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4247235,
+          47.2694951
+        ]
+      },
+      "properties": {
+        "title": "Noctali",
+        "description": "Ténèbres | 2137 PC | 182 PV | Vibrobscur",
+        "image": "Dark.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#705746",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 44,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.427825,
+          47.2769582
+        ]
+      },
+      "properties": {
+        "title": "Nymphali",
+        "description": "Fée | 3069 PC | 182 PV | Pouvoir Lunaire",
+        "image": "Fairy.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#D685AD",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 45,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4354286,
+          47.2639545
+        ]
+      },
+      "properties": {
+        "title": "Onix",
+        "description": "Roche / Sol | 1101 PC | 80 PV | Éboulement",
+        "image": "Rock.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#B6A136",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 46,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.428106,
+          47.2651699
+        ]
+      },
+      "properties": {
+        "title": "Palkia",
+        "description": "Eau / Dragon | 3991 PC | 175 PV | Spatio-Rift",
+        "image": "Water.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#00baff",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 47,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4334375,
+          47.2819371
+        ]
+      },
+      "properties": {
+        "title": "Pikachu",
+        "description": "Électrik | 938 PC | 80 PV | Tonnerre",
+        "image": "Electric.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#fff500",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 48,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4336106,
+          47.2752261
+        ]
+      },
+      "properties": {
+        "title": "Poussifeu",
+        "description": "Feu | 1093 PC | 90 PV | Flammèche",
+        "image": "Fire.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#ffce00",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 49,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.427752,
+          47.2726389
+        ]
+      },
+      "properties": {
+        "title": "Psykokwak",
+        "description": "Eau | 1106 PC | 95 PV | Choc Mental",
+        "image": "Water.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#00baff",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 50,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4253573,
+          47.2709623
+        ]
+      },
+      "properties": {
+        "title": "Rayquaza",
+        "description": "Dragon / Vol | 3835 PC | 191 PV | Draco-Ascension",
+        "image": "Dragon.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#6F35FC",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 51,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.431669,
+          47.262227
+        ]
+      },
+      "properties": {
+        "title": "Rondoudou",
+        "description": "Normal / Fée | 724 PC | 195 PV | Berceuse",
+        "image": "Normal.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#0027ff",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 52,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.430958,
+          47.279374
+        ]
+      },
+      "properties": {
+        "title": "Ronflex",
+        "description": "Normal | 3225 PC | 250 PV | Plaquage",
+        "image": "Normal.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#0027ff",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 53,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4289673,
+          47.277419
+        ]
+      },
+      "properties": {
+        "title": "Salamèche",
+        "description": "Feu | 980 PC | 84 PV | Flammèche",
+        "image": "Fire.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#ffce00",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 54,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4336106,
+          47.2748016
+        ]
+      },
+      "properties": {
+        "title": "Sulfura",
+        "description": "Feu / Vol | 3465 PC | 178 PV | Lance-Flammes",
+        "image": "Fire.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#ffce00",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 55,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4284258,
+          47.2739443
+        ]
+      },
+      "properties": {
+        "title": "Tiplouf",
+        "description": "Eau | 1075 PC | 98 PV | Bulles d'O",
+        "image": "Water.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#00baff",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 56,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4390993,
+          47.2605662
+        ]
+      },
+      "properties": {
+        "title": "Togepi",
+        "description": "Fée | 657 PC | 80 PV | Métronome",
+        "image": "Fairy.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#D685AD",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 57,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4252041,
+          47.2721054
+        ]
+      },
+      "properties": {
+        "title": "Tortank",
+        "description": "Eau | 2466 PC | 160 PV | Hydrocanon",
+        "image": "Water.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#00baff",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 58,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4290875,
+          47.2763428
+        ]
+      },
+      "properties": {
+        "title": "Typhlosion",
+        "description": "Feu | 2889 PC | 158 PV | Éruption",
+        "image": "Fire.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#ffce00",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 59,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4359879,
+          47.2621484
+        ]
+      },
+      "properties": {
+        "title": "Tyranocif",
+        "description": "Roche / Ténèbres | 3834 PC | 185 PV | Mâchouille",
+        "image": "Rock.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#B6A136",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 60,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.42632,
+          47.2862515
+        ]
+      },
+      "properties": {
+        "title": "Voltali",
+        "description": "Électrik | 2888 PC | 142 PV | Tonnerre",
+        "image": "Electric.svg",
+        "infobox": true,
+        "draggable": true,
+        "fill": "#fff500",
+        "stroke": "black",
+        "stroke-width": 2
+      }
+    }
+  ]
+}
