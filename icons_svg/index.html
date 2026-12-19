@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Liste</title>
+</head>
+<body>
+  <ul id="liste"></ul>
+  <pre id="err"></pre>
+  <script>
+    fetch("catalog.json")
+      .then(r => {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+      })
+      .then(files => {
+        const ul = document.getElementById("liste");
+        for (const f of files) {
+          const li = document.createElement("li");
+          li.textContent = f;
+          ul.appendChild(li);
+        }
+      })
+      .catch(e => {
+        document.getElementById("err").textContent = "Erreur : " + e.message;
+      });
+  </script>
+</body>
+</html>
